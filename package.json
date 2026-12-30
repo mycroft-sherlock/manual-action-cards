@@ -1,0 +1,1 @@
+{"name":"manual-action-cards","version":"0.3.0","private":true,"scripts":{"check":"node --check core.js && node --check app.js && node --check worker.js && node --check browser-smoke.cjs","test":"node --test core.test.js","test:browser":"node browser-smoke.cjs"},"devDependencies":{"playwright-core":"1.62.1"},"engines":{"node":">=20"}}

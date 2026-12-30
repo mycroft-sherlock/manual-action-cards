@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Manual Action Cards · 说明书行动卡",
+  "version": "0.3.0",
+  "description": "Offline editable tutorials, branching action cards, timers and run journal.",
+  "action": {
+    "default_title": "打开说明书行动卡"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'"
+  },
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
+}
